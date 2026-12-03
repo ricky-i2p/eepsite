@@ -1,0 +1,115 @@
+{{> partials/header.html}}
+
+<div class="page-body">
+    <h2 style="margin:0 0 14px;">Software</h2>
+    
+    <div class="projects">
+        <!-- Project 1: Eepsite -->
+        <div class="project-card">
+            <div class="project-top">
+                <div class="project-title">Eepsite</div>
+                <div class="badge">Language: C++</div>
+            </div>
+            <div class="meta">SHA-256 signature:
+                <div class="sha">ZIP: {{sha_zip}}</div>
+                <div class="sha">TAR.GZ: {{sha_tar}}</div>
+            </div>
+            <div class="actions">
+                <a href="static/source-code/eepsite/v2.0/v2.0.zip" class="btn btn-download">Download (zip)</a>
+                <a href="/source-code/eepsite/v2.0/v2.0.tar.gz" class="btn btn-download">Download (tar.gz)</a>
+                <a href="https://github.com/ricky-i2p/eepsite" class="btn link" target="_blank" rel="noopener" title="Visit GitHub Repository">
+                    GitHub <span class="external-icon">↗</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Project 2: Monte Etna -->
+        <div class="project-card">
+            <div class="project-top">
+                <div class="project-title">Monte Etna</div>
+                <div class="badge">Language: GSC</div>
+            </div>
+            <div class="meta">SHA-256 signature:
+                <div class="sha">RADIANT: 09043d7365ca61f03c3dec371d65bad61b24e8cde3c91abf92e007840a253fcb</div>
+                <div class="sha">WORKSHOP: ecd6006e5e16ef61228f4fa6d81ba10ba00225154fbc89fc545b59a0cb1ed10b</div>
+            </div>
+            <div class="actions">
+                <a href="/source-code/monte-etna/v1.0.2-alpha.3/v1.0.2-alpha.3.zip" class="btn btn-download" title="Requires Windows - BO3 Mod Tools">Download (radiant)</a>
+                <a href="/source-code/monte-etna/v1.0.2-alpha.3/workshop.zip" class="btn btn-download">Download (workshop)</a>
+                <a href="https://github.com/ricky-i2p/monte-etna" class="btn link" target="_blank" rel="noopener" title="Visit GitHub Repository">
+                    GitHub <span class="external-icon">↗</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="wrap">
+        <!-- Recreating your addSection logic -->
+        <div class="fieldset">
+            <div class="legend">C/C++</div>
+            <div class="list">
+                <div class="li">Crow</div>
+                <div class="li">Simple DirectMedia Layer</div>
+            </div>
+        </div>
+        <div class="fieldset">
+            <div class="legend">Python</div>
+            <div class="list">
+                <div class="li">Flask</div>
+                <div class="li">Django</div>
+            </div>
+        </div>
+        <div class="fieldset">
+            <div class="legend">JavaScript</div>
+            <div class="list">
+                <div class="li">Node.JS</div>
+            </div>
+        </div>
+        <div class="fieldset">
+            <div class="legend">PHP</div>
+            <div class="list">
+                <div class="li">Wordpress</div>
+            </div>
+        </div>
+        <div class="fieldset">
+            <div class="legend">SQL</div>
+            <div class="list">
+                <div class="li">SQLite</div>
+                <div class="li">PostgreSQL</div>
+            </div>
+        </div>
+        <div class="fieldset">
+            <div class="legend">API</div>
+            <div class="list">
+                <div class="li">Shippo</div>
+                <div class="li">Stripe</div>
+            </div>
+        </div>
+        <div class="fieldset">
+            <div class="legend">REST</div>
+            <div class="list">
+                <div class="li">Express.JS</div>
+                <div class="li">DjangoREST</div>
+            </div>
+        </div>
+        <div class="fieldset">
+            <div class="legend">Systems</div>
+            <div class="list">
+                <div class="li">Debian</div>
+                <div class="li">Nginx</div>
+                <div class="li">Gunicorn</div>
+                <div class="li">Git</div>
+                <div class="li">UFW</div>
+                <div class="li">SSH</div>
+            </div>
+        </div>
+        <div class="fieldset">
+            <div class="legend">GSC</div>
+            <div class="list">
+                <div class="li">Black Ops III - Mod Tools</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{{> partials/footer.html}}
